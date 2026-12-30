@@ -15,14 +15,14 @@ A clean, modern editorial website for **PKcam** — a vintage analog camera app 
 No APK file is bundled in the repo yet. Once your Android build (`PKcam.apk`) is ready, publish it to GitHub Releases:
 
 ```bash
-gh release create v1.0.0 path/to/PKcam.apk \
-  --repo Prath1k/PKcam-Website \
-  --title "PKcam v1.0.0" \
-  --notes "Initial release of PKcam for Android."
+gh release create v1.2.0 downloads/PKcam-1.2.0.apk \
+  --repo Prath1k/PKcamWebsite \
+  --title "PKcam v1.2.0" \
+  --notes "Initial release of PKcam v1.2.0 (build 53) for Android."
 ```
 
 Once published, the download button, file size, release date, and CDN URL automatically update to serve:
 
 ```text
-https://github.com/Prath1k/PKcam-Website/releases/latest/download/PKcam.apk
+https://github.com/Prath1k/PKcamWebsite/releases/latest/download/PKcam-1.2.0.apk
 ```

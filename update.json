@@ -1,7 +1,7 @@
 {
   "versionCode": 53,
   "versionName": "1.2.0",
-  "apkUrl": "https://github.com/Prath1k/PKcam-Website/releases/latest/download/PKcam-1.2.0.apk",
+  "apkUrl": "https://github.com/Prath1k/PKcamWebsite/releases/latest/download/PKcam-1.2.0.apk",
   "sha256": "aeff82447cd7a25909b21fefc4502c1cfd63f17d4dcc6ce3f8d50a23a594b4d6",
   "releaseNotes": "• AI Studio in Gallery: Perfect Shot Auto-Reframe, Magic Eraser & Auto Enhance\n• Portrait Bokeh with unique shaped highlights (Heart, Star, Hex, Diamond, Bubble)\n• Secure HTTPS OTA Update Checker"
 }

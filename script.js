@@ -5,7 +5,7 @@
 
 const SITE_CONFIG = {
   repoOwner: 'Prath1k',
-  repoName: 'PKcam-Website',
+  repoName: 'PKcamWebsite',
   apkFilename: 'PKcam-1.2.0.apk',
   localApkUrl: 'downloads/PKcam-1.2.0.apk',
   get latestApkUrl() {
