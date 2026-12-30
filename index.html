@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PKcam — Vintage Analog Camera for Android</title>
+  <meta name="description" content="A clean, distraction-free vintage analog camera app for Android. Classic rangefinder, SLR, TLR, instant, and cine emulations. Download the APK directly via GitHub CDN.">
+  <meta name="theme-color" content="#F5F1E8">
+  <meta property="og:title" content="PKcam — Vintage Analog Camera for Android">
+  <meta property="og:description" content="Shoot the world in grain, light & silver. Download the PKcam APK via GitHub CDN.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-camera.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="PKcam Home">
+        <span class="brand-aperture" aria-hidden="true"></span>
+        <span class="brand-wordmark">PKcam</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#cameras">Cameras</a>
+        <a href="#films">Film Lab</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#craft">Philosophy</a>
+        <a href="#download">Download</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#download" class="btn btn-dark btn-sm">
+          <span>Get APK</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14"></path>
+            <path d="m19 12-7 7-7-7"></path>
+          </svg>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#cameras">Cameras</a>
+      <a href="#films">Film Lab</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#craft">Philosophy</a>
+      <a href="#download">Download APK</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Analog Camera App &middot; Android</span>
+          </div>
+          <h1 class="hero-title">
+            Shoot the world in <em>grain</em>, light &amp; silver.
+          </h1>
+          <p class="hero-lead">
+            PKcam brings the quiet discipline of classic film photography to your pocket. Six vintage camera profiles, tactile manual dials, and archival monochrome &amp; cream tones &mdash; distributed directly via GitHub CDN.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="downloads/PKcam-1.2.0.apk" download="PKcam-1.2.0.apk" class="btn btn-dark btn-lg" id="hero-download-btn" data-apk-link>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" x2="12" y1="15" y2="3"></line>
+              </svg>
+              <span>Download APK</span>
+            </a>
+            <a href="#cameras" class="btn btn-outline btn-lg">
+              Explore Cameras
+            </a>
+          </div>
+
+          <dl class="hero-meta">
+            <div>
+              <dt>Release</dt>
+              <dd data-release-version>v1.2.0</dd>
+            </div>
+            <div>
+              <dt>Platform</dt>
+              <dd>Android 8.0+</dd>
+            </div>
+            <div>
+              <dt>Size</dt>
+              <dd>45.0 MB</dd>
+            </div>
+            <div>
+              <dt>Arch</dt>
+              <dd>arm64-v8a</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="archival-frame hero-frame">
+            <span class="frame-corner frame-corner-tl" aria-hidden="true"></span>
+            <span class="frame-corner frame-corner-tr" aria-hidden="true"></span>
+            <span class="frame-corner frame-corner-bl" aria-hidden="true"></span>
+            <span class="frame-corner frame-corner-br" aria-hidden="true"></span>
+            <img
+              src="assets/hero-camera.jpg"
+              alt="Classic Leica M3 black and brushed silver 35mm rangefinder camera on a clean warm cream surface"
+              width="1200"
+              height="900"
+              fetchpriority="high"
+            >
+          </div>
+          <figcaption class="plate-caption">
+            <span>FIG. 01 &mdash; PK-01 RANGEFINDER</span>
+            <span>35MM &middot; F/1.4 &middot; 1/250S</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Ticker Strip -->
+    <section class="film-strip-band" aria-label="Included vintage cameras and film stocks">
+      <div class="marquee-viewport">
+        <div class="marquee-track" id="marquee-track">
+          <span>PK-01 RANGEFINDER</span><span class="sep">&bull;</span>
+          <span>PK-02 CLASSIC SLR</span><span class="sep">&bull;</span>
+          <span>PK-03 TWIN LENS 6&times;6</span><span class="sep">&bull;</span>
+          <span>PK-04 INSTA CREAM</span><span class="sep">&bull;</span>
+          <span>PK-05 HALF-FRAME 17</span><span class="sep">&bull;</span>
+          <span>PK-06 CINE 8MM</span><span class="sep">&bull;</span>
+          <span>SILVER 400</span><span class="sep">&bull;</span>
+          <span>ARCHIVAL CREAM 200</span><span class="sep">&bull;</span>
+          <span>CLASSIC NOIR 100</span><span class="sep">&bull;</span>
+          <span>SOFT SEPIA 800</span><span class="sep">&bull;</span>
+          <!-- Duplicate for seamless loop -->
+          <span aria-hidden="true">PK-01 RANGEFINDER</span><span class="sep" aria-hidden="true">&bull;</span>
+          <span aria-hidden="true">PK-02 CLASSIC SLR</span><span class="sep" aria-hidden="true">&bull;</span>
+          <span aria-hidden="true">PK-03 TWIN LENS 6&times;6</span><span class="sep" aria-hidden="true">&bull;</span>
+          <span aria-hidden="true">PK-04 INSTA CREAM</span><span class="sep" aria-hidden="true">&bull;</span>
+          <span aria-hidden="true">PK-05 HALF-FRAME 17</span><span class="sep" aria-hidden="true">&bull;</span>
+          <span aria-hidden="true">PK-06 CINE 8MM</span><span class="sep" aria-hidden="true">&bull;</span>
+          <span aria-hidden="true">SILVER 400</span><span class="sep" aria-hidden="true">&bull;</span>
+          <span aria-hidden="true">ARCHIVAL CREAM 200</span><span class="sep" aria-hidden="true">&bull;</span>
+          <span aria-hidden="true">CLASSIC NOIR 100</span><span class="sep" aria-hidden="true">&bull;</span>
+          <span aria-hidden="true">SOFT SEPIA 800</span><span class="sep" aria-hidden="true">&bull;</span>
+        </div>
+      </div>
+      <button type="button" class="marquee-toggle" id="marquee-toggle" aria-label="Pause scrolling ticker">
+        Pause
+      </button>
+    </section>
+
+    <!-- Vintage Camera Collection -->
+    <section class="section" id="cameras">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">01 &mdash; Camera Shelf</p>
+            <h2 class="section-title">Six icons, calibrated for mobile glass.</h2>
+          </div>
+          <p class="section-desc">
+            Each virtual body models its own focal character, contrast curve, organic grain structure, and aspect ratio. Select any camera to inspect its specification sheet.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter cameras by format">
+          <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All Formats (06)</button>
+          <button type="button" class="filter-pill" data-filter="35mm" role="tab" aria-selected="false">35mm</button>
+          <button type="button" class="filter-pill" data-filter="medium" role="tab" aria-selected="false">Medium Format</button>
+          <button type="button" class="filter-pill" data-filter="instant" role="tab" aria-selected="false">Instant</button>
+          <button type="button" class="filter-pill" data-filter="cine" role="tab" aria-selected="false">Cine 8mm</button>
+        </div>
+
+        <div class="camera-grid" id="camera-grid">
+          <!-- Cards populated cleanly in HTML for instant render + progressive JS filtering & modal -->
+          <article class="camera-card reveal-item" data-format="35mm" data-camera-id="pk01">
+            <button type="button" class="camera-card-trigger" data-open-camera="pk01" aria-label="Inspect PK-01 Rangefinder specifications">
+              <div class="camera-media">
+                <img src="assets/hero-camera.jpg" alt="PK-01 classic Leica M3 35mm rangefinder camera" width="800" height="600" loading="lazy">
+                <span class="camera-badge">35mm</span>
+              </div>
+              <div class="camera-card-body">
+                <div class="camera-card-top">
+                  <span class="mono-label">PK-01 &middot; 1954</span>
+                  <span class="mono-label">35mm f/1.4</span>
+                </div>
+                <h3 class="camera-name">M-Rangefinder</h3>
+                <p class="camera-blurb">Quiet street geometry, deep shadow roll-off, and fine silver-halide micro-contrast.</p>
+                <div class="camera-specs-row">
+                  <span>3:2 Ratio</span>
+                  <span>ISO 400</span>
+                  <span>Inspect &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <article class="camera-card reveal-item" data-format="35mm" data-camera-id="pk02">
+            <button type="button" class="camera-card-trigger" data-open-camera="pk02" aria-label="Inspect PK-02 Classic SLR specifications">
+              <div class="camera-media">
+                <img src="assets/cam-slr.jpg" alt="PK-02 vintage Canon AE-1 35mm SLR camera with 50mm f/1.4 lens" width="800" height="600" loading="lazy">
+                <span class="camera-badge">35mm</span>
+              </div>
+              <div class="camera-card-body">
+                <div class="camera-card-top">
+                  <span class="mono-label">PK-02 &middot; 1973</span>
+                  <span class="mono-label">50mm f/1.4</span>
+                </div>
+                <h3 class="camera-name">Classic SLR</h3>
+                <p class="camera-blurb">All-mechanical clarity with crisp highlights, natural cream warmth, and tactile shutter pacing.</p>
+                <div class="camera-specs-row">
+                  <span>3:2 Ratio</span>
+                  <span>ISO 200</span>
+                  <span>Inspect &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <article class="camera-card reveal-item" data-format="medium" data-camera-id="pk03">
+            <button type="button" class="camera-card-trigger" data-open-camera="pk03" aria-label="Inspect PK-03 Twin Lens Reflex specifications">
+              <div class="camera-media">
+                <img src="assets/cam-tlr.jpg" alt="PK-03 classic 1951 Rolleiflex medium format twin-lens reflex camera" width="800" height="600" loading="lazy">
+                <span class="camera-badge">6&times;6</span>
+              </div>
+              <div class="camera-card-body">
+                <div class="camera-card-top">
+                  <span class="mono-label">PK-03 &middot; 1961</span>
+                  <span class="mono-label">80mm f/2.8</span>
+                </div>
+                <h3 class="camera-name">Twin Lens 6&times;6</h3>
+                <p class="camera-blurb">Square medium-format poise with velvety tonal transitions and whisper-smooth grain.</p>
+                <div class="camera-specs-row">
+                  <span>1:1 Ratio</span>
+                  <span>ISO 100</span>
+                  <span>Inspect &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <article class="camera-card reveal-item" data-format="instant" data-camera-id="pk04">
+            <button type="button" class="camera-card-trigger" data-open-camera="pk04" aria-label="Inspect PK-04 Insta Cream specifications">
+              <div class="camera-media">
+                <img src="assets/cam-polaroid.jpg" alt="PK-04 vintage Polaroid SX-70 instant Land camera" width="800" height="600" loading="lazy">
+                <span class="camera-badge">Instant</span>
+              </div>
+              <div class="camera-card-body">
+                <div class="camera-card-top">
+                  <span class="mono-label">PK-04 &middot; 1982</span>
+                  <span class="mono-label">38mm f/4.0</span>
+                </div>
+                <h3 class="camera-name">Insta Cream</h3>
+                <p class="camera-blurb">Archival cream borders, soft lifted blacks, and nostalgic sunlit flash aesthetics.</p>
+                <div class="camera-specs-row">
+                  <span>4:5 Border</span>
+                  <span>ISO 640</span>
+                  <span>Inspect &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <article class="camera-card reveal-item" data-format="35mm" data-camera-id="pk05">
+            <button type="button" class="camera-card-trigger" data-open-camera="pk05" aria-label="Inspect PK-05 Half-Frame 17 specifications">
+              <div class="camera-media">
+                <img src="assets/cam-half-frame.jpg" alt="PK-05 vintage Olympus Pen F half-frame 35mm camera" width="800" height="600" loading="lazy">
+                <span class="camera-badge">Half-Frame</span>
+              </div>
+              <div class="camera-card-body">
+                <div class="camera-card-top">
+                  <span class="mono-label">PK-05 &middot; 1968</span>
+                  <span class="mono-label">28mm f/2.8</span>
+                </div>
+                <h3 class="camera-name">Half-Frame 17</h3>
+                <p class="camera-blurb">Pocket diptychs with twice the frames per roll, punchy contrast, and unmistakable pocket grain.</p>
+                <div class="camera-specs-row">
+                  <span>Diptych</span>
+                  <span>ISO 400</span>
+                  <span>Inspect &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <article class="camera-card reveal-item" data-format="cine" data-camera-id="pk06">
+            <button type="button" class="camera-card-trigger" data-open-camera="pk06" aria-label="Inspect PK-06 Cine 8mm specifications">
+              <div class="camera-media">
+                <img src="assets/cam-cine.jpg" alt="PK-06 vintage Paillard Bolex B8 8mm handheld cine film camera" width="800" height="600" loading="lazy">
+                <span class="camera-badge">Cine 8mm</span>
+              </div>
+              <div class="camera-card-body">
+                <div class="camera-card-top">
+                  <span class="mono-label">PK-06 &middot; 1971</span>
+                  <span class="mono-label">24fps Emul.</span>
+                </div>
+                <h3 class="camera-name">Cine 8mm</h3>
+                <p class="camera-blurb">Cinematic gate weave, soft halation blooms, and warm archival sepia-monochrome reels.</p>
+                <div class="camera-specs-row">
+                  <span>16:9 / 4:3</span>
+                  <span>ISO 500</span>
+                  <span>Inspect &rarr;</span>
+                </div>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Film Lab (Dark Obsidian Section) -->
+    <section class="section section-dark" id="films">
+      <div class="container">
+        <div class="section-header section-header-dark">
+          <div>
+            <p class="section-kicker section-kicker-light">02 &mdash; Darkroom Preview</p>
+            <h2 class="section-title">Test the stocks before you press the shutter.</h2>
+          </div>
+          <p class="section-desc">
+            Switch between PKcam&rsquo;s four signature monochrome and cream emulsions to preview contrast, tonal warmth, and silver grain directly on sample frames.
+          </p>
+        </div>
+
+        <div class="lab-grid">
+          <div class="lab-stage">
+            <div class="lab-frame" id="lab-frame" data-stock="silver">
+              <img
+                id="lab-image"
+                src="assets/photo-coastal-cream.jpg"
+                alt="Minimalist monochrome photograph of wicker beach chairs along a quiet ocean shore"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+              <div class="lab-grain-overlay" aria-hidden="true"></div>
+              <div class="lab-stamp" id="lab-stamp" aria-hidden="true">'26 12 30</div>
+            </div>
+            <div class="lab-readout">
+              <span id="lab-readout-stock">STOCK: SILVER 400</span>
+              <span id="lab-readout-meta">ISO 400 &middot; +18 CONTRAST &middot; FINE GRAIN</span>
+            </div>
+          </div>
+
+          <div class="lab-controls">
+            <div class="control-group">
+              <p class="mono-label mono-light">Select Emulsion</p>
+              <div class="stock-list" role="radiogroup" aria-label="Film emulsion selector">
+                <button type="button" class="stock-option is-active" data-stock="silver" role="radio" aria-checked="true">
+                  <span class="stock-swatch stock-swatch-silver" aria-hidden="true"></span>
+                  <span class="stock-copy">
+                    <strong>Silver 400</strong>
+                    <small>Neutral gelatin monochrome, balanced midtones.</small>
+                  </span>
+                  <span class="mono-label">B&amp;W</span>
+                </button>
+                <button type="button" class="stock-option" data-stock="cream" role="radio" aria-checked="false">
+                  <span class="stock-swatch stock-swatch-cream" aria-hidden="true"></span>
+                  <span class="stock-copy">
+                    <strong>Archival Cream 200</strong>
+                    <small>Lifted ivory highlights, soft warm paper fade.</small>
+                  </span>
+                  <span class="mono-label">CREAM</span>
+                </button>
+                <button type="button" class="stock-option" data-stock="noir" role="radio" aria-checked="false">
+                  <span class="stock-swatch stock-swatch-noir" aria-hidden="true"></span>
+                  <span class="stock-copy">
+                    <strong>Classic Noir 100</strong>
+                    <small>Deep obsidian shadows, punchy editorial crispness.</small>
+                  </span>
+                  <span class="mono-label">HIGH</span>
+                </button>
+                <button type="button" class="stock-option" data-stock="sepia" role="radio" aria-checked="false">
+                  <span class="stock-swatch stock-swatch-sepia" aria-hidden="true"></span>
+                  <span class="stock-copy">
+                    <strong>Soft Sepia 800</strong>
+                    <small>Pushed emulsion with subtle warm amber patina.</small>
+                  </span>
+                  <span class="mono-label">VINTAGE</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <p class="mono-label mono-light">Sample Plate</p>
+              <div class="sample-thumbs">
+                <button type="button" class="sample-thumb is-active" data-sample-src="assets/photo-coastal-cream.jpg" data-sample-alt="Minimalist monochrome photograph of wicker beach chairs along a quiet ocean shore" aria-label="Coastal shoreline sample">
+                  <img src="assets/photo-coastal-cream.jpg" alt="" width="120" height="90" loading="lazy">
+                </button>
+                <button type="button" class="sample-thumb" data-sample-src="assets/photo-street-bw.jpg" data-sample-alt="Quiet cobblestone alleyway in black and white 35mm film" aria-label="Cobblestone alley sample">
+                  <img src="assets/photo-street-bw.jpg" alt="" width="120" height="90" loading="lazy">
+                </button>
+                <button type="button" class="sample-thumb" data-sample-src="assets/photo-cafe-bw.jpg" data-sample-alt="Overhead black and white still life of a vintage SLR camera and espresso cup on a wooden desk" aria-label="Morning desk sample">
+                  <img src="assets/photo-cafe-bw.jpg" alt="" width="120" height="90" loading="lazy">
+                </button>
+                <button type="button" class="sample-thumb" data-sample-src="assets/photo-architecture.jpg" data-sample-alt="Archival black and white photograph of a modernist desert administration building" aria-label="Archival architecture sample">
+                  <img src="assets/photo-architecture.jpg" alt="" width="120" height="90" loading="lazy">
+                </button>
+              </div>
+            </div>
+
+            <div class="control-group control-inline">
+              <label class="toggle-row" for="date-stamp-toggle">
+                <span>Quartz Date Stamp</span>
+                <input type="checkbox" id="date-stamp-toggle" checked>
+                <span class="toggle-track" aria-hidden="true"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Sheet / Gallery -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">03 &mdash; Contact Sheet</p>
+            <h2 class="section-title">Frames from the archive.</h2>
+          </div>
+          <p class="section-desc">
+            Select any print to open the full-resolution archival lightbox. Use arrow keys or click the frame controls to step through the roll.
+          </p>
+        </div>
+
+        <div class="gallery-masonry">
+          <figure class="print-card print-tall reveal-item">
+            <button type="button" class="print-trigger" data-lightbox-index="0" aria-label="View Frame 01A: Afternoon Alleyway">
+              <div class="print-mat">
+                <img src="assets/photo-street-bw.jpg" alt="Quiet cobblestone Italian street in high-contrast black and white 35mm film" width="800" height="1000" loading="lazy">
+              </div>
+              <figcaption class="print-meta">
+                <span>01A &mdash; Afternoon Alleyway</span>
+                <span>PK-01 &middot; SILVER 400</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="print-card reveal-item">
+            <button type="button" class="print-trigger" data-lightbox-index="1" aria-label="View Frame 02A: Quiet Shoreline">
+              <div class="print-mat">
+                <img src="assets/photo-coastal-cream.jpg" alt="Wicker beach chairs along a monochrome northern coast beneath pale clouds" width="800" height="600" loading="lazy">
+              </div>
+              <figcaption class="print-meta">
+                <span>02A &mdash; Quiet Shoreline</span>
+                <span>PK-03 &middot; CREAM 200</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="print-card print-tall reveal-item">
+            <button type="button" class="print-trigger" data-lightbox-index="2" aria-label="View Frame 03A: Morning Desk">
+              <div class="print-mat">
+                <img src="assets/photo-cafe-bw.jpg" alt="Overhead black and white photograph of a classic SLR camera, espresso cup, and wooden table" width="800" height="1000" loading="lazy">
+              </div>
+              <figcaption class="print-meta">
+                <span>03A &mdash; Morning Desk</span>
+                <span>PK-02 &middot; NOIR 100</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="print-card reveal-item">
+            <button type="button" class="print-trigger" data-lightbox-index="3" aria-label="View Frame 04A: Desert Archive">
+              <div class="print-mat">
+                <img src="assets/photo-architecture.jpg" alt="Vintage archival monochrome photograph of a minimalist desert administration building" width="800" height="600" loading="lazy">
+              </div>
+              <figcaption class="print-meta">
+                <span>04A &mdash; Desert Archive</span>
+                <span>PK-03 &middot; SILVER 400</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="print-card print-tall reveal-item">
+            <button type="button" class="print-trigger" data-lightbox-index="4" aria-label="View Frame 05A: Rangefinder in Hand">
+              <div class="print-mat">
+                <img src="assets/photo-portrait-bw.jpg" alt="Photographer holding a vintage rangefinder camera outdoors" width="800" height="1000" loading="lazy">
+              </div>
+              <figcaption class="print-meta">
+                <span>05A &mdash; Rangefinder in Hand</span>
+                <span>PK-01 &middot; SEPIA 800</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="print-card print-wide reveal-item">
+            <button type="button" class="print-trigger" data-lightbox-index="5" aria-label="View Frame 06A: 35mm Slide Mounts">
+              <div class="print-mat">
+                <img src="assets/flatlay-film-rolls.jpg" alt="Flatlay of vintage 35mm slide film mounts arranged cleanly" width="1200" height="675" loading="lazy">
+              </div>
+              <figcaption class="print-meta">
+                <span>06A &mdash; 35mm Slide Mounts</span>
+                <span>STUDIO &middot; ARCHIVE</span>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy / Craft Section -->
+    <section class="section section-cream-deep" id="craft">
+      <div class="container">
+        <figure class="editorial-banner reveal-item">
+          <img src="assets/flatlay-film-rolls.jpg" alt="Overhead editorial flatlay of vintage 35mm slide film mounts" width="1600" height="900" loading="lazy">
+        </figure>
+
+        <div class="pillars-grid">
+          <article class="pillar">
+            <span class="mono-label">01 / DISCIPLINE</span>
+            <h3>Zero clutter in the viewfinder.</h3>
+            <p>No ads, no social feeds, no subscription walls. Just frame lines, shutter feel, and the light directly in front of you.</p>
+          </article>
+          <article class="pillar">
+            <span class="mono-label">02 / EMULSION</span>
+            <h3>Organic tone &amp; silver grain.</h3>
+            <p>Subtle halation, lifted cream highlights, and fine chemical-style grain tuned carefully for monochrome and warm archival shots.</p>
+          </article>
+          <article class="pillar">
+            <span class="mono-label">03 / OWNERSHIP</span>
+            <h3>Offline, local, and yours forever.</h3>
+            <p>Every exposure is processed on-device and saved straight to your gallery. No cloud accounts, no tracking, no compressed uploads.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download APK via GitHub CDN -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="download-card reveal-item">
+          <div class="download-card-main">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>Direct Distribution &middot; GitHub CDN</span>
+            </div>
+            <h2 class="download-title">Install <em>PKcam</em> on Android.</h2>
+            <p class="download-desc">
+              Hosted cleanly on GitHub Releases CDN for fast, tamper-evident direct downloads. No app store middleman, no background updaters.
+            </p>
+
+            <div class="download-actions">
+              <a
+                href="downloads/PKcam-1.2.0.apk"
+                download="PKcam-1.2.0.apk"
+                class="btn btn-dark btn-lg"
+                id="apk-download-btn"
+                data-apk-link
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" x2="12" y1="15" y2="3"></line>
+                </svg>
+                <span>Download PKcam-1.2.0.apk</span>
+              </a>
+
+              <button type="button" class="btn btn-outline btn-lg" id="copy-cdn-btn">
+                <span id="copy-cdn-label">Copy CDN URL</span>
+              </button>
+            </div>
+
+            <div class="cdn-url-box">
+              <span class="mono-label">GITHUB CDN</span>
+              <code id="cdn-url-text">https://github.com/Prath1k/PKcam-Website/releases/latest/download/PKcam-1.2.0.apk</code>
+            </div>
+
+            <p class="release-status" id="release-status" role="status" aria-live="polite">
+              Bundled v1.2.0 build (45.0 MB) ready &middot; Checking GitHub Releases CDN&hellip;
+            </p>
+
+            <details class="install-guide">
+              <summary>How to install the APK on Android</summary>
+              <ol>
+                <li>Tap <strong>Download PKcam-1.2.0.apk</strong> above to fetch the package.</li>
+                <li>Open the downloaded file from your browser or <em>Files</em> app. If prompted, enable <strong>Install unknown apps</strong> for that source.</li>
+                <li>Tap <strong>Install</strong>, open PKcam, grant camera &amp; storage permission, and start shooting.</li>
+              </ol>
+            </details>
+          </div>
+
+          <aside class="download-specs" aria-label="Package specifications">
+            <h3 class="mono-label specs-heading">Release Sheet</h3>
+            <dl class="specs-list">
+              <div>
+                <dt>File</dt>
+                <dd id="spec-filename">PKcam-1.2.0.apk</dd>
+              </div>
+              <div>
+                <dt>Version</dt>
+                <dd data-release-version>v1.2.0 (Build 53)</dd>
+              </div>
+              <div>
+                <dt>Size</dt>
+                <dd id="spec-size">45.0 MB</dd>
+              </div>
+              <div>
+                <dt>Updated</dt>
+                <dd id="spec-date">Dec 30, 2026</dd>
+              </div>
+              <div>
+                <dt>SHA-256</dt>
+                <dd title="aeff82447cd7a25909b21fefc4502c1cfd63f17d4dcc6ce3f8d50a23a594b4d6">aeff8244&hellip;4b4d6</dd>
+              </div>
+              <div>
+                <dt>Minimum OS</dt>
+                <dd>Android 8.0 (API 26)</dd>
+              </div>
+              <div>
+                <dt>Architecture</dt>
+                <dd>arm64-v8a</dd>
+              </div>
+              <div>
+                <dt>CDN Mirror</dt>
+                <dd><a href="https://github.com/Prath1k/PKcam-Website/releases" target="_blank" rel="noopener noreferrer">GitHub Releases &nearr;</a></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-aperture" aria-hidden="true"></span>
+          <span class="brand-wordmark">PKcam</span>
+        </a>
+        <p class="footer-note">Clean vintage analog photography for Android. Crafted in black, white &amp; archival cream.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#cameras">Cameras</a>
+        <a href="#films">Film Lab</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#download">Download APK</a>
+        <a href="https://github.com/Prath1k/PKcam-Website" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 PKcam. All frames reserved.</span>
+      <span class="mono-label">HOSTED &middot; GITHUB CDN</span>
+    </div>
+  </footer>
+
+  <!-- Camera Spec Modal -->
+  <dialog id="camera-dialog" class="editorial-dialog" closedby="any" aria-labelledby="camera-dialog-title">
+    <div class="dialog-shell">
+      <button type="button" class="dialog-close" data-close-dialog="camera-dialog" aria-label="Close camera specifications">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      <div class="camera-dialog-grid">
+        <div class="camera-dialog-media">
+          <img id="camera-dialog-img" src="assets/hero-camera.jpg" alt="" width="800" height="600">
+        </div>
+        <div class="camera-dialog-body">
+          <p class="mono-label" id="camera-dialog-code">PK-01 &middot; 1954</p>
+          <h2 id="camera-dialog-title" class="dialog-title">M-Rangefinder</h2>
+          <p id="camera-dialog-desc" class="dialog-desc"></p>
+          <dl class="dialog-specs" id="camera-dialog-specs"></dl>
+          <a href="#download" class="btn btn-dark" id="camera-dialog-cta">Get APK with this camera</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Gallery Lightbox Modal -->
+  <dialog id="lightbox-dialog" class="editorial-dialog lightbox-dialog" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+      <div class="lightbox-topbar">
+        <span class="mono-label mono-light" id="lightbox-counter">01 / 06</span>
+        <button type="button" class="dialog-close dialog-close-light" data-close-dialog="lightbox-dialog" aria-label="Close photo lightbox">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="assets/photo-street-bw.jpg" alt="" width="1200" height="900">
+      </figure>
+
+      <div class="lightbox-bottom">
+        <div>
+          <h2 id="lightbox-title" class="lightbox-title">Afternoon Colonnade</h2>
+          <p class="mono-label mono-light" id="lightbox-meta">PK-01 &middot; SILVER 400 &middot; 35MM F/2.8</p>
+        </div>
+        <div class="lightbox-nav">
+          <button type="button" class="lightbox-btn" id="lightbox-prev" aria-label="Previous photo">&larr; Prev</button>
+          <button type="button" class="lightbox-btn" id="lightbox-next" aria-label="Next photo">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
