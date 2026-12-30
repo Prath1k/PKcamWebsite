@@ -6,8 +6,8 @@
 const SITE_CONFIG = {
   repoOwner: 'Prath1k',
   repoName: 'PKcamWebsite',
-  apkFilename: 'PKcam-1.2.0.apk',
-  localApkUrl: 'downloads/PKcam-1.2.0.apk',
+  apkFilename: 'PKcam-1.2.1.apk',
+  localApkUrl: 'downloads/PKcam-1.2.1.apk',
   get latestApkUrl() {
     return `https://github.com/${this.repoOwner}/${this.repoName}/releases/latest/download/${this.apkFilename}`;
   },
@@ -414,7 +414,7 @@ async function hydrateLatestRelease() {
     });
     if (!res.ok) {
       releaseStatus.textContent =
-        'Bundled PKcam-1.2.0.apk (45.0 MB) ready for direct download — publish a GitHub Release to switch to GitHub Releases CDN.';
+        'Signed PKcam-1.2.1.apk (21.4 MB) ready for direct download — publish a GitHub Release to switch to GitHub Releases CDN.';
       return;
     }
 
@@ -449,7 +449,7 @@ async function hydrateLatestRelease() {
     }
   } catch {
     releaseStatus.textContent =
-      'Bundled PKcam-1.2.0.apk (45.0 MB) ready for direct download.';
+      'Signed PKcam-1.2.1.apk (21.4 MB) ready for direct download.';
   }
 }
 
